@@ -1,0 +1,29 @@
+﻿<UserControl x:Class="MSS_TreeForMe.View.HandlerLeaderboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent">
+
+    <StackPanel>
+        <Border Background="#E8F5E9" CornerRadius="8" Margin="0,0,0,12" Padding="15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="{Binding AllAdminStats[0].AdminName}" FontSize="15" FontWeight="SemiBold" Foreground="#1C3B22" VerticalAlignment="Center"/>
+                <TextBlock Grid.Column="1" Text="{Binding AllAdminStats[0].ProcessedCount}" FontSize="18" FontWeight="Bold" Foreground="#5C9E42"/>
+            </Grid>
+        </Border>
+
+        <Border Background="#E8F5E9" CornerRadius="8" Margin="0,0,0,12" Padding="15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="{Binding AllAdminStats[1].AdminName}" FontSize="15" FontWeight="SemiBold" Foreground="#1C3B22" VerticalAlignment="Center"/>
+                <TextBlock Grid.Column="1" Text="{Binding AllAdminStats[1].ProcessedCount}" FontSize="18" FontWeight="Bold" Foreground="#5C9E42"/>
+            </Grid>
+        </Border>
+    </StackPanel>
+</UserControl>
