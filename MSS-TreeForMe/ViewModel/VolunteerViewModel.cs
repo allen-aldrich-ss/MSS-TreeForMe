@@ -90,7 +90,7 @@ namespace MSS_TreeForMe.ViewModel
 
             VolunteerInfo = new ObservableCollection<VolunteerModel>();
             FilteredVolunteers = new ObservableCollection<VolunteerModel>();
-            NewVolunteer = new VolunteerModel { DateApplied = DateTime.Today };
+
 
             MetroManilaCities = new ObservableCollection<string>
             {
